@@ -91,15 +91,29 @@ This project presents a centralized Power BI dashboard that analyzes representat
 
 ### Executive Dashboard
 
-![Executive Dashboard](Screenshots/dashboard1.png)
+![Executive Dashboard](Screenshots/dashboard%201.png)
 
 ### Operational Analysis
 
-![Operational Analysis](Screenshots/dashboard2.png)
+![Operational Analysis](Screenshots/dashboard%202.png)
 
 ### Performance Insights
 
-![Performance Insights](Screenshots/dashboard3.png)
+![Performance Insights](Screenshots/dashboad%203.png)
+
+---
+
+## 🌐 Live Working Streamlit Portal
+
+The complete, working multi-page **Streamlit** portal is located in [`Streamlit_Portal/`](Streamlit_Portal/) and includes all 6 interactive pages (*Home*, *Dashboard Overview*, *Dataset Overview*, *Documentation*, *About Project*, and *SQL Data Exploration*):
+
+```bash
+cd Streamlit_Portal
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+To deploy on **Streamlit Community Cloud**: select this repository, branch `main`, and set the Main file path to `Streamlit_Portal/app.py`.
 
 ---
 

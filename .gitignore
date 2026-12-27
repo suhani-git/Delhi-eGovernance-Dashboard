@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets & OS files
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.log

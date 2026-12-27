@@ -1,0 +1,24 @@
+Delhi e-Governance Citizen Service Performance Dashboard — Dataset Notes
+
+Dataset nature
+"This is a representative analytical dataset created for a Business Analysis / Business Intelligence portfolio project. It is not official operational data from any Delhi Government department. Service names, districts, and general order-of-magnitude volumes are based on publicly available information about real Delhi e-governance services; month-by-month figures were generated to follow consistent, realistic business rules so the dataset behaves the way a real operational dataset would."
+
+Coverage
+"24 months (Jan 2024 - Dec 2025) x 11 Delhi districts x 8 digital services = 2,112 rows."
+
+Business rules applied
+"- Applications Received grow ~8% year-over-year, with service- and district-specific volumes."
+- Applications Completed is always <= Applications Received; Pending = Received - Completed.
+- Average Processing Days (2.5-12.0 days) and Resolution Time trend downward over the period.
+- SLA Compliance % ranges 85-99 and trends upward.
+- Citizen Satisfaction ranges 3.8-4.8 and trends upward.
+- Complaints Received trend downward as a share of applications; Complaints Resolved <= Complaints Received.
+- Digital Adoption % improves roughly every quarter.
+
+Data validation performed
+"Row count confirmed at 2,112 with zero duplicates and zero blank cells. Month, Year, District and Service values checked against fixed lists (no typos/case issues). Completed <= Received, Pending = Received - Completed, and Complaints Resolved <= Complaints Received all verified with zero violations. SLA Compliance %, Citizen Satisfaction, and Digital Adoption confirmed within expected ranges. Average Processing Days was tightened to a 2.5-12.0 day band after an initial check found values outside the expected 3-12 day guideline. Year-over-year Applications Received growth was positive for all 88 District-Service combinations (average +7.8%)."
+
+"Record_ID, Quarter, Service Category, and Pending Applications are live Excel formulas, not hardcoded values (Service Category uses XLOOKUP against the Mapping sheet). Performance Status is a formula tier based on SLA Compliance % (>=96 Excellent, >=93 Good, >=90 Average, else Needs Improvement). Conditional formatting flags any SLA / Satisfaction / Digital Adoption value that falls outside its expected range."
+
+Generated
+10 Jul 2026
